@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "illusory-face-eeg",
-  "description": "This dataset comprises EEG recordings and behavioral data from 300 face, illusory face, and matched non-face object stimuli presented during three tasks: spontaneous dissimilarity judgments, face-likeness ratings, and face/object discrimination. Neural activity was recorded while participants performed an orthogonal target detection task during stimulus presentation at 3.75 Hz, enabling investigation of the neural correlates underlying distinct stages of spontaneous face perception.",
-  "methods_description": "EEG data were collected during presentation of 300 images (human faces, illusory faces, and matched non-face objects) displayed centrally at 3.75 Hz. Participants completed three behavioral tasks: a triplet odd-one-out dissimilarity task, face-likeness ratings on a 0-10 scale, and a speeded face/object categorization task, while simultaneously performing an orthogonal target detection task during EEG recording.",
+  "description": "EEG dataset investigating the neural time course of spontaneous face perception, including face pareidolia. Participants viewed 300 images of human faces, illusory faces, and matched non-face objects presented centrally at 3.75 Hz while performing an orthogonal target detection task. The study also involved behavioural tasks (odd-one-out dissimilarity, face-likeness ratings, and face/object categorisation) using the same stimuli.",
+  "methods_description": "Images were presented centrally at 3.75 Hz during EEG recording while participants performed an orthogonal target detection task. Complementary behavioural tasks comprised a triplet odd-one-out spontaneous dissimilarity task, face-like ratings on a 0-10 scale, and a speeded face/object categorisation task.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -29,26 +29,21 @@
       "term": "face perception"
     },
     {
-      "term": "visual perception"
-    },
-    {
-      "term": "event-related potentials"
+      "term": "face pareidolia"
     },
     {
       "term": "illusory faces"
     },
     {
-      "term": "object recognition"
+      "term": "visual perception"
+    },
+    {
+      "term": "rapid serial visual presentation"
     }
   ],
   "related_identifiers": [
     {
       "identifier": "https://github.com/nemarDatasets/on005642",
-      "identifier_type": "URL",
-      "relation_type": "IsDescribedBy"
-    },
-    {
-      "identifier": "https://nemar.org/dataexplorer/detail?dataset_id=on005642",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
     },
@@ -66,6 +61,11 @@
       "identifier": "10.18112/openneuro.ds005642.v1.0.1",
       "identifier_type": "DOI",
       "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/on005642",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "funding_references": [
@@ -85,7 +85,7 @@
     "eeg"
   ],
   "sizes": [
-    "34.4 GB (105 files)"
+    "32.04 GB (105 files)"
   ],
   "formats": [
     ".bdf",
